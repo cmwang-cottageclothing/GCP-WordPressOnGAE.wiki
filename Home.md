@@ -1,4 +1,6 @@
-Basic procedure please read https://github.com/GoogleCloudPlatform/php-docs-samples/tree/master/appengine/wordpress
+Basic procedure please read 
+https://github.com/GoogleCloudPlatform/php-docs-samples/tree/master/appengine/wordpress
+https://cloud.google.com/php/tutorials/wordpress-app-engine-flexible
 
 Local environment Debian 9.1
 
