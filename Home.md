@@ -1,4 +1,5 @@
-Basic procedure please read 
+**Basic procedure please read**
+
 [Google App Engine for PHP](https://github.com/GoogleCloudPlatform/php-docs-samples/tree/master/appengine/wordpress)
 
 [Hosting WordPress in the App Engine Flexible Environment](https://cloud.google.com/php/tutorials/wordpress-app-engine-flexible)
@@ -50,11 +51,21 @@ The helper script can be run in an interactive mode.
 
 php wordpress-helper.php setup
 
+Use gcloud init to interactively create a specific configuration for your google cloud project
+
+Choose the database name carefully.  I use the same database name locally and on the google cloud
+
+Create a 2nd MySQL server instance in google cloud
+
 There are two types of MySQL server instances the 1st and 2nd generation.
  
 A 2nd generation of MySQL ver 5.6 is confirmed that can be used in GAE.
 
 A 2nd generation of MySQL ver 5.7 is confirmed that can be used in GAE.
+
+Click the SQL tab in Google Cloud Platform
+
+Choose the 2nd generation MySQL 5.7 with the smallest scale.
 
 Before using the cloud_sql_proxy, the local mysqld must be stopped.
     sudo service mysqld stop
