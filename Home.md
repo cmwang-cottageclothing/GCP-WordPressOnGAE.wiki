@@ -1,13 +1,59 @@
 Basic procedure please read 
-https://github.com/GoogleCloudPlatform/php-docs-samples/tree/master/appengine/wordpress
-https://cloud.google.com/php/tutorials/wordpress-app-engine-flexible
+[Google App Engine for PHP](https://github.com/GoogleCloudPlatform/php-docs-samples/tree/master/appengine/wordpress)
+
+[Hosting WordPress in the App Engine Flexible Environment](https://cloud.google.com/php/tutorials/wordpress-app-engine-flexible)
 
 Local environment Debian 9.1
 
-However, the above document for running WordPress on GAE may not be up to date.
-Some research is made and recorded in this project.
-There are two types of MySQL server instances.
+First install all the prerequisites
+
+Install Composer
+
+Create a new Cloud Project on Developers Console
+
+Enable Billing on that project
+
+Create App Engine default bucket at App Engine Setting Page(Now the default bucket is created for you by defauly)
+
+Install Google Cloud SDK(**<--Note this**)
+
+When install Google Cloud SDK, please follow https://cloud.google.com/sdk/downloads#versioned.
+Then the Google PHP SDK is more easily to be downloaded, or you have to build Google PHP SDK manually.
+
+Now get the local WordPress to run.
+
+**Clone the repository**
+
+    git clone https://github.com/GoogleCloudPlatform/php-docs-samples.git.
+
+I clone this repository in my home directory.
+
+**Go to the directory**
+
+    cd php-docs-samples/appengine/wordpress
+
+**Install the dependencies**
+
+    composer install
+
+**Run the helper script**
+
+    php wordpress-helper.php setup -n \
+    -d ./wordpress-project \
+    --db_instance=tutorial-sql-instance \
+    --db_name=tutorialdb \
+    --db_user=tutorial-user \
+    -p [YOUR_PROJECT_ID] \
+    --db_password=[YOUR_DATABASE_PASSWORD]
+
+The helper script can be run in an interactive mode.
+
+php wordpress-helper.php setup
+
+There are two types of MySQL server instances the 1st and 2nd generation.
+ 
 A 2nd generation of MySQL ver 5.6 is confirmed that can be used in GAE.
+
 A 2nd generation of MySQL ver 5.7 is confirmed that can be used in GAE.
 
 Before using the cloud_sql_proxy, the local mysqld must be stopped.
