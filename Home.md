@@ -106,10 +106,21 @@ INSTANCE CONNECTION NAME can be found in Instance details
         -instances=[INSTANCE CONNECTION NAME]=tcp:3306 \
         -credential_file=[CREDENTIAL_FILE_CREATED_IN_SERVICE_ACCOUNT_SECTION]
 
-After connect to the cloud sql server, open another terminal to create databases and users.
+After connect to the cloud Cloud server, open another terminal window and run the command below to connect to Cloud SQL instance
+
+    mysql -h 127.0.0.1 -u cmwang -p
 
 Use the same steps for creating the local databases and users to create databases and users on Google Cloud SQL.
 
+Keep connection of cloud_sql_proxy, WordPress installation can be done by
+    wp core install \
+        --url=stage.cottageclothing.biz \
+        --title='Site Title' \
+        --admin_user='USER NAME' \
+        --admin_password='PASSWORD' \
+        --admin_email='USER EMAIL' \
+        --skip-email \
+        --path=PATH_TO_WORDPRESS
 
 
 
