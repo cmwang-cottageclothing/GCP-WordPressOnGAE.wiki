@@ -21,6 +21,13 @@ Install Google Cloud SDK(**<--Note this**)
 When install Google Cloud SDK, please follow https://cloud.google.com/sdk/downloads#versioned.
 Then the Google PHP SDK is more easily to be downloaded, or you have to build Google PHP SDK manually.
 
+#Prepare the local database#
+Install MySQL
+Create a database for WordPress
+Create a user and grant the user all the privileges for the database
+Flush the privileges
+ 
+
 Now get the local WordPress to run.
 
 **Clone the repository**
