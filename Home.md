@@ -106,6 +106,8 @@ INSTANCE CONNECTION NAME can be found in Instance details
         -instances=[INSTANCE CONNECTION NAME]=tcp:3306 \
         -credential_file=[CREDENTIAL_FILE_CREATED_IN_SERVICE_ACCOUNT_SECTION]
 
+Enable Cloud SQL Administration API by visiting https://console.developers.google.com/apis/api/sqladmin.googleapis.com/overview?project=[PROJECT_ID]. 
+
 After connect to the cloud Cloud server, open another terminal window and run the command below to connect to Cloud SQL instance
 
     mysql -h 127.0.0.1 -u cmwang -p
