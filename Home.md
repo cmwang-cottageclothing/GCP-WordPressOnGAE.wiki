@@ -116,7 +116,7 @@ Use the same steps for creating the local databases and users to create database
 
 Keep connection of cloud_sql_proxy, WordPress installation can be done by
     wp core install \
-        --url=stage.cottageclothing.biz \
+        --url=your.domain.name \
         --title='Site Title' \
         --admin_user='USER NAME' \
         --admin_password='PASSWORD' \
